@@ -1,0 +1,8 @@
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+
+# Keystore configuration
+key.properties
+# release.jks is committed for automated GitHub Actions CI/CD release signing
